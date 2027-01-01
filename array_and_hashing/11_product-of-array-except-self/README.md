@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/product-of-array-except-self/  |  **Difficulty:** Medium
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Compute products of all other elements without using division.
 - **Input:** `nums = [1,2,3,4]`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {
@@ -41,4 +41,4 @@ class Solution {
 }
 ```
 
-**Optimization:** Reuse the result array for prefix products and multiply by a running suffix product to reach O(1) auxiliary space.
+**Space optimization:** Save prefixes in the output array and maintain a running suffix product (O(1) extra space).

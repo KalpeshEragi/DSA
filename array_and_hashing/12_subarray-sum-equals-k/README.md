@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/subarray-sum-equals-k/  |  **Difficulty:** Medium
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Count contiguous subarrays summing to k.
 - **Input:** `nums = [1,1,1], k = 2`
@@ -10,11 +10,11 @@
 - **Pattern:** Running Sum (brute force); optimal: Prefix Sum + HashMap
 - **Approach:** For each start index, extend the subarray and update its running sum; count whenever sum == k.
 - **Trick:** Optimal: maintain prefix-sum frequencies starting with `{0:1}`; add `freq(prefix - k)` before recording current prefix.
-- **Complexity:** Your code: Time O(n²), Space O(1). Optimal: Time O(n), Space O(n).
+- **Complexity:** Brute force: O(n²) time, O(1) space. Prefix sums: O(n) time, O(n) space.
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {
@@ -34,4 +34,4 @@ class Solution {
 }
 ```
 
-**Review note:** This is the original quadratic solution, which may time out on large inputs. Prefer the prefix-sum HashMap optimization for interviews.
+**Note:** Nested loops may time out; use prefix-sum frequencies for O(n) time.
