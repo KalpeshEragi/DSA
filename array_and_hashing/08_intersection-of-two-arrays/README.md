@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/intersection-of-two-arrays/  |  **Difficulty:** Easy
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Return distinct numbers present in both arrays.
 - **Input:** `nums1 = [1,2,2,1], nums2 = [2,2]`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 import java.util.*;

@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/missing-number/  |  **Difficulty:** Easy
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Find the missing value among distinct numbers from 0 to n.
 - **Input:** `nums = [3,0,1]`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {
