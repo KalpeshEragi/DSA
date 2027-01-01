@@ -8,16 +8,42 @@
 - **Input:** `nums1 = [1,2,2,1], nums2 = [2,2]`
 - **Output:** `[2]`
 - **Pattern:** HashSet
-- **Approach:** Build set from nums1; collect matching nums2 values in another set.
-- **Trick:** Set removes duplicates; membership gives intersection.
-- **Complexity:** Time O(n + m) expected; Space O(n + m).
+- **Approach:** Build a set from nums1; append matches from nums2 to a list, then remove each matched value.
+- **Trick:** Removing each match prevents duplicate output.
+- **Complexity:** Time O(n + m) expected; Space O(n) auxiliary, where n = nums1.length.
 
 ---
 
 ## My full Java solution
 
-> Awaiting your original Java solution. We will preserve your full code here, then annotate only if useful.
-
 ```java
-// Paste your original solution here.
+import java.util.*;
+
+
+
+class Solution {
+    public int[] intersection(int[] nums1, int[] nums2) {
+        Set<Integer> set = new HashSet<>();
+        ArrayList<Integer> list = new ArrayList<>();
+
+        for( int i =0 ; i<nums1.length ; i++){
+            set.add(nums1[i]);
+        }
+
+        for(int i = 0 ; i<nums2.length ; i++){
+            if(set.contains(nums2[i])){
+                list.add(nums2[i]);
+                set.remove(nums2[i]);
+            }
+        }
+
+        int[] arr = new int[list.size()];
+
+        for (int i = 0; i < list.size(); i++) {
+            arr[i] = list.get(i);
+        }
+
+        return arr;
+    }
+}
 ```
