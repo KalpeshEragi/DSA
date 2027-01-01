@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/contains-duplicate/  |  **Difficulty:** Easy
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Check if any integer occurs at least twice.
 - **Input:** `nums = [1,2,3,1]`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 import java.util.*;
@@ -34,4 +34,4 @@ class Solution {
 }
 ```
 
-**Review note:** The second `set.add(nums[i])` in `else` is redundant because the condition already added that element. Kept unchanged above to preserve your code.
+**Note:** `set.add()` already inserts new elements; the second call is unnecessary.

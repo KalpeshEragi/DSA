@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/two-sum/  |  **Difficulty:** Easy
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Find indices of two distinct elements whose sum is target.
 - **Input:** `nums = [2,7,11,15], target = 9`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 import java.util.*;

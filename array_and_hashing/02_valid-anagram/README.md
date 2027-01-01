@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/valid-anagram/  |  **Difficulty:** Easy
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Check whether two strings contain exactly the same character counts.
 - **Input:** `s = "anagram", t = "nagaram"`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {
@@ -36,5 +36,3 @@ class Solution {
     }
 }
 ```
-
-**Review note:** This is your original body; add `import java.util.*;` in a standalone Java source file outside LeetCode.
