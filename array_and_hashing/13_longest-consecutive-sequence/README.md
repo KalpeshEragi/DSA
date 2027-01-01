@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/longest-consecutive-sequence/  |  **Difficulty:** Medium
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Find longest run of consecutive integer values in unsorted input.
 - **Input:** `nums = [100,4,200,1,3,2]`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {
@@ -47,5 +47,3 @@ class Solution {
     }
 }
 ```
-
-**Standalone Java:** Add `import java.util.*;` when running outside LeetCode.

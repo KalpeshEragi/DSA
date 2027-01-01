@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/top-k-frequent-elements/  |  **Difficulty:** Medium
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Return k most frequent values.
 - **Input:** `nums = [1,1,1,2,2,3], k = 2`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {
@@ -61,5 +61,3 @@ class Solution {
     }
 }
 ```
-
-**Standalone Java:** Add `import java.util.*;` when running outside LeetCode.

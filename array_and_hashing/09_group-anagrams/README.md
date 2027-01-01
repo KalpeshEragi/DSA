@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/group-anagrams/  |  **Difficulty:** Medium
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Group words containing the same characters with the same frequencies.
 - **Input:** `strs = ["eat","tea","tan","ate","nat","bat"]`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {
@@ -38,5 +38,3 @@ class Solution {
     }
 }
 ```
-
-**Standalone Java:** Add `import java.util.*;` when running outside LeetCode.
