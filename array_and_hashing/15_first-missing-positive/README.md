@@ -16,8 +16,31 @@
 
 ## My full Java solution
 
-> Awaiting your original Java solution. We will preserve your full code here, then annotate only if useful.
-
 ```java
-// Paste your original solution here.
+class Solution {
+    public void swap(int[] nums,int i , int pos){
+        int temp = nums[i];
+        nums[i]=nums[pos];
+        nums[pos]=temp;
+    }
+
+    public int firstMissingPositive(int[] nums) {
+        int n = nums.length;
+        for (int i = 0; i < n; i++) {
+            while (nums[i] > 0 && nums[i] <= n 
+                   && nums[i] != nums[nums[i] - 1]) {
+
+                int pos = nums[i] - 1;
+                swap(nums, i, pos);
+            }
+        }
+
+        for(int i =0;i<nums.length;i++){
+            if(nums[i]!=i+1){
+                return i+1;
+            }
+        }
+        return n+1;
+    }
+}
 ```
