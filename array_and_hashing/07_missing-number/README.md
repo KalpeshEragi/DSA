@@ -7,17 +7,26 @@
 - **Question:** Find the missing value among distinct numbers from 0 to n.
 - **Input:** `nums = [3,0,1]`
 - **Output:** `2`
-- **Pattern:** XOR
-- **Approach:** XOR all indices 0..n with all array values.
-- **Trick:** a XOR a = 0: cancelling 0..n and array leaves missing.
+- **Pattern:** Arithmetic Sum
+- **Approach:** Compute `n * (n + 1) / 2`, subtract the actual array sum.
+- **Trick:** Expected sum minus actual sum gives the missing value.
 - **Complexity:** Time O(n); Space O(1).
 
 ---
 
 ## My full Java solution
 
-> Awaiting your original Java solution. We will preserve your full code here, then annotate only if useful.
-
 ```java
-// Paste your original solution here.
+class Solution {
+    public int missingNumber(int[] nums) {
+        int n = nums.length;
+        int originalSum = (n*(n+1))/2 ;
+        int currSum = 0 ;
+        for(int i = 0; i<n ;i++){
+            currSum+=nums[i];
+        }
+        return originalSum - currSum ;
+        
+    }
+}
 ```
