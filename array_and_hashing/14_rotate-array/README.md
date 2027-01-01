@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/rotate-array/  |  **Difficulty:** Medium
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Rotate array right by k steps, in place.
 - **Input:** `nums = [1,2,3,4,5,6,7], k = 3`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {

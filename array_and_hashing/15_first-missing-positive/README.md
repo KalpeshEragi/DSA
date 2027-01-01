@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/first-missing-positive/  |  **Difficulty:** Hard
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Find the smallest positive integer absent from the array, in linear time and constant extra space.
 - **Input:** `nums = [3,4,-1,1]`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {
