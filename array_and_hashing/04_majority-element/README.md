@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/majority-element/  |  **Difficulty:** Easy
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Return the value appearing more than half the time (guaranteed to exist).
 - **Input:** `nums = [2,2,1,1,1,2,2]`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {

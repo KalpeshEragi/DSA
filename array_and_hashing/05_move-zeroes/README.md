@@ -2,7 +2,7 @@
 
 **LeetCode:** https://leetcode.com/problems/move-zeroes/  |  **Difficulty:** Easy
 
-## ⚡ 10-second revision
+## Quick revision
 
 - **Question:** Move all zeros to the end, preserving nonzero order, in place.
 - **Input:** `nums = [0,1,0,3,12]`
@@ -14,7 +14,7 @@
 
 ---
 
-## My full Java solution
+## Java solution
 
 ```java
 class Solution {
